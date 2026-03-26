@@ -257,14 +257,14 @@ arduinocarsecurity/
 
 ## 📧 İletişim
 
-**Ömer Faruk Özdemir**
+**abdullah caner bahadır**
 
 |             |                                                                        |
 | ----------- | ---------------------------------------------------------------------- |
-| 📧 E-posta  | [dev.omer.ozdemir@gmail.com](mailto:dev.omer.ozdemir@gmail.com)        |
-| 📱 Telefon  | 0533 448 64 24                                                         |
-| 💼 LinkedIn | [linkedin.com/in/ozdmromer24](https://www.linkedin.com/in/ozdmromer24) |
-| 🐙 GitHub   | [github.com/ozdemirCeng](https://github.com/ozdemirCeng)               |
+| 📧 E-posta  | [caner.bahadir24@icloud.com](mailto:dev.omer.ozdemir@gmail.com)        |
+| 📱 Telefon  | 05531776324                                                         |
+| 💼 LinkedIn | [linkedin.com/in/canerbahadır](https://www.linkedin.com/in/caner-bahad%C4%B1r-765305297/) |
+| 🐙 GitHub   | [github.com/canerbahadr](https://github.com/canerbahadr)               |
 
 ---
 
